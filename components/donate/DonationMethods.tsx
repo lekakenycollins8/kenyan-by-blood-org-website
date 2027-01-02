@@ -77,10 +77,18 @@ export default function DonationMethods({
                 <h3 className="text-2xl font-bold mb-3">{method.title}</h3>
                 <p className="mb-6 text-white/90">{method.description}</p>
                 <Button asChild className="bg-white hover:bg-gray-100 text-black rounded-full group">
-                  <Link href={method.href}>
-                    {method.ctaLabel}
-                    <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
+                  {/* /bms is a separate app, so it needs a plain link and a full page load. */}
+                  {method.href === "/bms" ? (
+                    <a href={method.href}>
+                      {method.ctaLabel}
+                      <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                    </a>
+                  ) : (
+                    <Link href={method.href}>
+                      {method.ctaLabel}
+                      <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                    </Link>
+                  )}
                 </Button>
               </div>
             </motion.div>

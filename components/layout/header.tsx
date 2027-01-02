@@ -4,13 +4,11 @@ import { useState, useEffect, useRef } from "react"
 import Link from "next/link"
 import { NAV_LINKS } from "@/lib/constants"
 import { Menu, X, ChevronDown } from "lucide-react"
-import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
-// Both open the blood mobilisation system. They are plain links, not <Link>,
-// because /bms is a separate app and needs a full page load.
-const SIGN_IN = "/bms/login"
-const SIGN_UP = "/bms/register"
+// Opens the blood mobilisation system, where people create an account, sign in and book a place.
+// A plain link, not <Link>, because /bms is a separate app and needs a full page load.
+const DONATE = "/bms"
 
 // Dropdown menu component for navigation
 function DropdownMenu({ link, scrolled }: { link: any, scrolled: boolean }) {
@@ -141,40 +139,14 @@ export default function Header() {
         {/* CTA Button */}
         <div className="hidden xl:flex items-center">
             <a
-              href={SIGN_IN}
+              href={DONATE}
               className={cn(
-                "inline-flex items-center font-medium text-sm transition-colors py-2 px-4 rounded-md",
-                scrolled
-                  ? "text-black hover:bg-[#006600]/10 hover:text-[#006600]"
-                  : "text-white hover:bg-white/10 hover:text-[#DC241f]",
+                "inline-flex h-11 items-center rounded-full border-2 border-white px-8 text-sm font-semibold text-white transition-colors",
+                scrolled ? "bg-[#DC241f] hover:bg-[#b01c19]" : "bg-[#006600] hover:bg-[#004d00]",
               )}
             >
-              Sign in
+              Donate Now
             </a>
-            <a
-              href={SIGN_UP}
-              className={cn(
-                "inline-flex items-center h-11 px-6 ml-1 mr-3 rounded-full border-2 text-sm font-semibold transition-colors",
-                scrolled
-                  ? "border-[#006600] text-[#006600] hover:bg-[#006600] hover:text-white"
-                  : "border-white text-white hover:bg-white hover:text-black",
-              )}
-            >
-              Sign up
-            </a>
-            <Button
-            variant="default"
-            size="lg"
-            className={cn(
-              "rounded-full font-semibold",
-              scrolled
-              ? "bg-[#DC241f] hover:bg-[#b01c19] text-white border-2 border-white"
-              : "bg-[#006600] hover:bg-[#004d00] text-white border-2 border-white",
-            )}
-            onClick={() => window.location.href = '/donate#waystosupport'}
-            >
-            Donate Now
-            </Button>
         </div>
 
         {/* Mobile Menu Button */}
@@ -228,39 +200,12 @@ export default function Header() {
                 </Link>
               );
             })}
-            <div className="grid grid-cols-2 gap-3 mt-4 md:max-w-md">
-              <a
-                href={SIGN_IN}
-                className="inline-flex h-11 items-center justify-center rounded-full border border-[#006600] text-sm font-medium text-[#006600] hover:bg-[#006600] hover:text-white"
-              >
-                Sign in
-              </a>
-              <a
-                href={SIGN_UP}
-                className="inline-flex h-11 items-center justify-center rounded-full bg-[#006600] text-sm font-medium text-white hover:bg-[#004d00]"
-              >
-                Sign up
-              </a>
-              {/* <Button
-                variant="outline"
-                size="lg"
-                className="rounded-full border-[#006600] text-[#006600] hover:bg-[#006600] hover:text-white"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Register
-              </Button> */}
-                <Button
-                variant="default"
-                size="lg"
-                className="rounded-full bg-[#DC241f] hover:bg-[#b01c19] text-white"
-                onClick={() => {
-                  setIsMenuOpen(false)
-                  window.location.href = '/donate'
-                }}
-                >
-                Donate Now
-                </Button>
-            </div>
+            <a
+              href={DONATE}
+              className="!mt-4 inline-flex h-12 items-center justify-center rounded-full bg-[#DC241f] text-base font-semibold text-white hover:bg-[#b01c19] md:max-w-md"
+            >
+              Donate Now
+            </a>
           </nav>
         </div>
       )}

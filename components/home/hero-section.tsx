@@ -78,7 +78,8 @@ export default function HeroSection() {
                   variant="outline"
                   size="sm"
                   className="rounded-full border-[#DC241f] text-[#DC241f] hover:bg-[#DC241f] hover:text-white"
-                  onClick={() => window.location.href = '/donate'}
+                  aria-label="Donate blood"
+                  onClick={() => window.location.href = '/bms'}
                 >
                   <ArrowRight className="h-4 w-4" />
                 </Button>
@@ -99,7 +100,8 @@ export default function HeroSection() {
                   variant="outline"
                   size="sm"
                   className="rounded-full border-[#006600] text-[#006600] hover:bg-[#006600] hover:text-white"
-                  onClick={() => window.location.href = '/contact'}
+                  aria-label="Schedule a visit"
+                  onClick={() => window.location.href = '/bms'}
                 >
                   <ArrowRight className="h-4 w-4" />
                 </Button>

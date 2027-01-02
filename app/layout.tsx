@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Red_Hat_Display } from 'next/font/google';
 import Script from 'next/script';
+import { RELOAD_SCRIPT } from '@/lib/reload-script';
 
 const redHat = Red_Hat_Display({ 
   subsets: ['latin'],
@@ -39,6 +40,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: RELOAD_SCRIPT }} />
         <link rel="canonical" href="https://iamkenyanbyblood.org" />
         {/* Schema.org Organization Markup */}
         <script

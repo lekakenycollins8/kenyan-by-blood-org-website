@@ -61,7 +61,8 @@ export const FOOTER_LINKS = [
   {
     title: "Get Involved",
     links: [
-      { name: "Donate Blood", path: "/donate" },
+      { name: "Donate Blood", path: "/bms" },
+      { name: "Ways to Support", path: "/donate" },
       { name: "Volunteer", path: "/contact" },
       { name: "Partner With Us", path: "/partners" },
       { name: "Host A Drive", path: "/partners" },
