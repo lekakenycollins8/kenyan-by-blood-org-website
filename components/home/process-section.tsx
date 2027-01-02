@@ -130,7 +130,7 @@ export default function ProcessSection() {
               variant="default"
               size="lg"
               className="bg-[#DC241f] hover:bg-[#b01c19] text-white rounded-full group"
-              onClick={() => window.location.href = '/donate'}
+              onClick={() => window.location.href = '/bms'}
             >
               Start Donating Today
               <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />

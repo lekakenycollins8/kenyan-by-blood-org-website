@@ -40,9 +40,12 @@ export default function CTASection() {
                 variant="default"
                 size="lg"
                 className="bg-white text-[#DC241f] hover:bg-gray-100 rounded-full shadow-lg group"
+                asChild
               >
-                Donate Blood Now
-                <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                <a href="/bms">
+                  Donate Blood Now
+                  <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                </a>
               </Button>
               <Button
                 variant="outline"
