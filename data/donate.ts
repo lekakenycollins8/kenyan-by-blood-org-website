@@ -49,7 +49,7 @@ export const donatePageData = {
       title: "Donate Blood",
       description: "Find a donation center or sign up for an upcoming drive.",
       ctaLabel: "Sign Up",
-      href: "/contact",
+      href: "/bms",
     },
     {
       icon: "wallet",

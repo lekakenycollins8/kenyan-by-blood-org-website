@@ -3,7 +3,6 @@
 import { motion } from "framer-motion"
 import { ArrowDown } from "lucide-react"
 import Image from "next/image"
-import Link from "next/link"
 import { Button } from "@/components/ui/button"
 
 export default function AboutHero() {
@@ -78,7 +77,7 @@ export default function AboutHero() {
                 <ArrowDown className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:animate-bounce" />
               </Button>
 
-              <Link href="/donate" className="w-full sm:w-auto">
+              <a href="/bms" className="w-full sm:w-auto">
                 <Button
                 variant="outline"
                 className="border-white text-black hover:bg-white/20 px-6 py-4 sm:px-8 sm:py-6 rounded-full text-base sm:text-lg font-medium w-full"
@@ -86,7 +85,7 @@ export default function AboutHero() {
                 >
                 Donate Now
                 </Button>
-              </Link>
+              </a>
             </div>
 
             {/* Blood Drop Animation - Hidden on mobile to save space */}

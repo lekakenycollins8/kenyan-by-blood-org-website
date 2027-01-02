@@ -91,10 +91,10 @@ export default function CallToAction() {
               className="bg-white text-red-700 hover:bg-gray-100 rounded-full shadow-lg font-semibold text-base px-8 py-6 group"
               asChild
             >
-              <Link href="/donate">
+              <a href="/bms">
                 Donate Blood Now
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
+              </a>
             </Button>
             <Button
               size="lg"

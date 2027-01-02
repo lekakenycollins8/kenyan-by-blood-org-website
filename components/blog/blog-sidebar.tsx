@@ -34,12 +34,12 @@ export default function BlogSidebar({ recentPosts }: BlogSidebarProps) {
         <p className="text-gray-700 mb-4">
           Your donation can save up to three lives. Find a donation center near you.
         </p>
-        <Link 
-          href="/donate"
+        <a
+          href="/bms"
           className="inline-block px-4 py-2 bg-[#DC241f] text-white rounded-md hover:bg-[#DC241f]/90 transition-colors"
         >
           Donate Now
-        </Link>
+        </a>
       </div>
     </>
   );

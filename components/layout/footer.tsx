@@ -101,12 +101,19 @@ export default function Footer() {
               <ul className="space-y-2">
                 {group.links.map((link) => (
                   <li key={link.name}>
-                    <Link 
-                      href={link.path}
-                      className="text-gray-300 hover:text-[#DC241f] transition-colors"
-                    >
-                      {link.name}
-                    </Link>
+                    {/* /bms is a separate app, so it needs a plain link and a full page load. */}
+                    {link.path === "/bms" ? (
+                      <a href={link.path} className="text-gray-300 hover:text-[#DC241f] transition-colors">
+                        {link.name}
+                      </a>
+                    ) : (
+                      <Link 
+                        href={link.path}
+                        className="text-gray-300 hover:text-[#DC241f] transition-colors"
+                      >
+                        {link.name}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>

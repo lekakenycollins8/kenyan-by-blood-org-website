@@ -392,7 +392,7 @@ export default function BloodDonationImpact() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.5, delay: 0.6 }}
           >
-            <a href="/donate" className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-medium py-3 px-6 rounded-full transition-colors">
+            <a href="/bms" className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-medium py-3 px-6 rounded-full transition-colors">
               Donate Blood Today
               <ArrowRight className="h-4 w-4" />
             </a>
